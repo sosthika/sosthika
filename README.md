@@ -76,19 +76,13 @@ Ostad Platform — Successfully Completed
 ---
 
 ## GitHub Statistics
+## GitHub Statistics
 
 <div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=sosthika&show_icons=true&theme=github_dark&hide_border=true&include_all_commits=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sosthika&layout=compact&theme=github_dark&hide_border=true" />
-
-<br/>
 
 <img width="70%" src="https://streak-stats.demolab.com?user=sosthika&theme=github-dark-blue&hide_border=true" />
 
 </div>
-
 ---
 
 ## Contact
