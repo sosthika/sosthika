@@ -3,11 +3,11 @@
 
 # Sosthika Bepari
 
-### Aspiring AI/ML Engineer
+### Aspiring AI/ML Engineer | Python Developer
 
-Building intelligent applications with Python, Machine Learning and Deep Learning.
+Building intelligent applications with Machine Learning, Deep Learning and AI.
 
-[Portfolio](https://sosthika-ai-portfolio.vercel.app/)
+[![Visit My Portfolio Website](https://img.shields.io/badge/VISIT_MY_PORTFOLIO_WEBSITE-333333?style=for-the-badge)](https://sosthika-ai-portfolio.vercel.app/)
 
 </div>
 
@@ -15,15 +15,15 @@ Building intelligent applications with Python, Machine Learning and Deep Learnin
 
 ## About Me
 
-I am a Computer Science and Engineering student interested in Artificial Intelligence and Machine Learning.
+I am a Computer Science and Engineering student at Canadian University of Bangladesh with an interest in Artificial Intelligence and Machine Learning.
 
-I enjoy learning new technologies and developing practical AI-powered applications. My current focus is on Machine Learning, Deep Learning, NLP and AI application development.
+I enjoy learning new technologies and developing practical AI-powered applications. My current focus is Machine Learning, Deep Learning, Natural Language Processing and AI application development.
 
 ---
 
 ## Technical Skills
 
-**Programming Language**
+**Programming**
 
 ![Python](https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white)
 
@@ -41,6 +41,11 @@ I enjoy learning new technologies and developing practical AI-powered applicatio
 ![Git](https://img.shields.io/badge/Git-555555?style=flat-square)
 ![Docker](https://img.shields.io/badge/Docker-555555?style=flat-square)
 
+**Deployment & Hosting**
+
+![Render](https://img.shields.io/badge/Render-555555?style=flat-square&logo=render&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-555555?style=flat-square&logo=vercel&logoColor=white)
+
 ---
 
 ## Featured Project
@@ -49,7 +54,7 @@ I enjoy learning new technologies and developing practical AI-powered applicatio
 
 An AI-powered fake news detection application designed to analyze Bangla, Banglish and English news-like text.
 
-**Technologies:** Python, FastAPI, React, TF-IDF, Logistic Regression.
+**Technologies:** Python, FastAPI, React, TF-IDF and Logistic Regression.
 
 - Machine Learning-based text classification.
 - Multilingual text analysis.
@@ -68,7 +73,7 @@ Canadian University of Bangladesh — Ongoing
 
 **AI and Machine Learning Engineering Course**
 
-Completed
+Ostad Platform — Successfully Completed
 
 ---
 
@@ -86,18 +91,7 @@ Completed
 
 ## Contact
 
-**Portfolio:** https://sosthika-ai-portfolio.vercel.app/
+**Portfolio:** [Visit My Portfolio Website](https://sosthika-ai-portfolio.vercel.app/)
 
 **Email:** sosthikabrpari740@gmail.com
 
-
-
----
-
-<div align="center">
-
-### ✨ Learning • Building • Growing ✨
-
-**Thanks for visiting my profile!**
-
-</div>
