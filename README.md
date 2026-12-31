@@ -110,10 +110,5 @@ Learning | Building | Growing
 
 ---
 
-<div align="center">
-
-Learning | Building | Growing
-
-</div>
 
 
