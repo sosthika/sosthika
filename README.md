@@ -1,5 +1,4 @@
 
-<div align="center">
 
 # Sosthika Bepari
 
@@ -9,9 +8,7 @@ Building intelligent applications with Machine Learning, Deep Learning and AI.
 
 [![Visit My Portfolio Website](https://img.shields.io/badge/VISIT_MY_PORTFOLIO_WEBSITE-172554?style=for-the-badge&logo=vercel&logoColor=white)](https://sosthika-ai-portfolio.vercel.app/)
 
-</div>
 
----
 
 ## About Me
 
