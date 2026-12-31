@@ -76,7 +76,6 @@ Ostad Platform — Successfully Completed
 ---
 
 ## GitHub Statistics
-## GitHub Statistics
 
 <div align="center">
 
