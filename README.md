@@ -62,7 +62,6 @@ An AI-powered fake news detection application designed to analyze Bangla, Bangli
 [Live Demo](https://banglaguard-frontend.onrender.com/)
 
 ---
-
 ## Education & Qualifications
 
 **Bachelor of Science in Computer Science & Engineering**
@@ -73,6 +72,7 @@ Canadian University of Bangladesh — Ongoing
 
 Ostad Platform — Successfully Completed
 
+**Achievement:** Ranked 1st in Class
 ---
 
 ## GitHub Statistics
@@ -96,6 +96,17 @@ Ostad Platform — Successfully Completed
 **Portfolio:** [Visit My Portfolio Website](https://sosthika-ai-portfolio.vercel.app/)
 
 **Email:** sosthikabrpari740@gmail.com
+---
+
+<div align="center">
+
+### Thank You for Visiting My Profile
+
+Thank you for taking the time to explore my work.
+
+Learning | Building | Growing
+
+</div>
 
 ---
 
