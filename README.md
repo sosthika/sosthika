@@ -1,91 +1,96 @@
 
 <div align="center">
 
-# 👋 Hi, I'm Sosthika Bepari
+# Sosthika Bepari
 
-### Aspiring AI/ML Engineer | Python Developer
+### Aspiring AI/ML Engineer
 
-Building intelligent solutions with Machine Learning, Deep Learning & AI.
+Building intelligent applications with Python, Machine Learning and Deep Learning.
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit_My_Website-6C63FF?style=for-the-badge)](https://sosthika-ai-portfolio.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GitHub-sosthika-181717?style=for-the-badge&logo=github)](https://github.com/sosthika)
+[Portfolio](https://sosthika-ai-portfolio.vercel.app/)
 
 </div>
 
 ---
 
-## 👩‍💻 About Me
+## About Me
 
-- 🎓 Computer Science & Engineering student at Canadian University of Bangladesh.
-- 🤖 Completed an AI and ML Engineering course.
-- 🧠 Interested in Machine Learning, Deep Learning, NLP and RAG.
-- 🐍 Working with Python and AI application development.
-- 🚀 Building practical AI/ML projects.
-- 🌱 Continuously learning and improving my engineering skills.
+I am a Computer Science and Engineering student interested in Artificial Intelligence and Machine Learning.
 
-## 🛠️ Technical Skills
+I enjoy learning new technologies and developing practical AI-powered applications. My current focus is on Machine Learning, Deep Learning, NLP and AI application development.
 
-**Programming**
+---
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+## Technical Skills
+
+**Programming Language**
+
+![Python](https://img.shields.io/badge/Python-333333?style=flat-square&logo=python&logoColor=white)
 
 **AI & Machine Learning**
 
-![Machine Learning](https://img.shields.io/badge/Machine_Learning-102A43?style=for-the-badge)
-![Deep Learning](https://img.shields.io/badge/Deep_Learning-6C63FF?style=for-the-badge)
-![NLP](https://img.shields.io/badge/NLP-00897B?style=for-the-badge)
-![RAG](https://img.shields.io/badge/RAG-7952B3?style=for-the-badge)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-444444?style=flat-square)
+![Deep Learning](https://img.shields.io/badge/Deep_Learning-444444?style=flat-square)
+![NLP](https://img.shields.io/badge/NLP-444444?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG-444444?style=flat-square)
 
 **Development Tools**
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-555555?style=flat-square)
+![React](https://img.shields.io/badge/React-555555?style=flat-square)
+![Git](https://img.shields.io/badge/Git-555555?style=flat-square)
+![Docker](https://img.shields.io/badge/Docker-555555?style=flat-square)
 
 ---
 
-## 🚀 Featured Project
+## Featured Project
 
-### 🛡️ BanglaGuard AI
+### BanglaGuard AI
 
-An AI-powered Bangla fake news detection application.
+An AI-powered fake news detection application designed to analyze Bangla, Banglish and English news-like text.
 
-- Detects potentially misleading news text.
-- Uses TF-IDF and Logistic Regression.
-- Supports Bangla, Banglish and English text input.
-- Built with Python, FastAPI and React.
+**Technologies:** Python, FastAPI, React, TF-IDF, Logistic Regression.
 
-🔗 [Source Code](https://github.com/sosthika/BanglaGuard-AI)  
-🌐 [Live Demo](https://banglaguard-frontend.onrender.com/)
+- Machine Learning-based text classification.
+- Multilingual text analysis.
+- OCR-based image text extraction.
 
----
-
-## 🎓 Education & Learning
-
-- **BSc in Computer Science & Engineering** — Canadian University of Bangladesh (Ongoing)
-- **AI and ML Engineering Course** — Completed
+[View Source Code](https://github.com/sosthika/BanglaGuard-AI) |
+[Live Demo](https://banglaguard-frontend.onrender.com/)
 
 ---
 
-## 📊 GitHub Statistics
+## Education & Qualifications
+
+**Bachelor of Science in Computer Science & Engineering**
+
+Canadian University of Bangladesh — Ongoing
+
+**AI and Machine Learning Engineering Course**
+
+Completed
+
+---
+
+## GitHub Statistics
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sosthika&show_icons=true&theme=tokyonight&hide_border=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sosthika&show_icons=true&theme=default&hide_border=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sosthika&layout=compact&theme=tokyonight&hide_border=true)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=sosthika&theme=tokyonight&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=sosthika&layout=compact&theme=default&hide_border=true)
 
 </div>
 
 ---
 
-## 🌐 Let's Connect
+## Contact
 
-- 💼 Portfolio: https://sosthika-ai-portfolio.vercel.app/
-- 🐙 GitHub: https://github.com/sosthika
+**Portfolio:** https://sosthika-ai-portfolio.vercel.app/
+
+**Email:** sosthikabrpari740@gmail.com
+
+
 
 ---
 
